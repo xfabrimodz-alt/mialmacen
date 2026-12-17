@@ -3,51 +3,160 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mi Almacén · Ventas, stock y caja para tu comercio</title>
-<meta name="description" content="App para Android que registra ventas, stock, fiados y caja de tu comercio, y los comparte entre los teléfonos del negocio.">
+<title>Mi Almacén · Ventas, stock, fiados y caja de tu comercio</title>
+<meta name="description" content="App para Android que registra ventas, stock, fiados y caja de tu comercio, y los comparte entre los teléfonos del negocio. Probala gratis 14 días.">
+<meta name="theme-color" content="#111318">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 200 200%27%3E%3Crect width=%27200%27 height=%27200%27 rx=%2746%27 fill=%27%2316a34a%27/%3E%3Cg transform=%27translate(28,27) scale(.72)%27 fill=%27none%27 stroke=%27%23fff%27 stroke-linecap=%27round%27%3E%3Cpath d=%27M46 150V92c0-16 12-26 27-26s27 10 27 26v58M100 150V92c0-16 12-26 27-26s27 10 27 26v58%27 stroke-width=%2720%27/%3E%3Cpath d=%27M40 54h120%27 stroke-width=%2710%27/%3E%3C/g%3E%3C/svg%3E">
 <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-<header class="barra"><a href="index.html" class="marca">🏪 Mi Almacén</a></header>
-<main>
+
+<header class="barra">
+  <div class="contenedor">
+    <a href="index.html" class="marca"><svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" rx="46" fill="#16a34a"/><g transform="translate(28,27) scale(.72)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><path d="M46 150V92c0-16 12-26 27-26s27 10 27 26v58M100 150V92c0-16 12-26 27-26s27 10 27 26v58" stroke-width="20"/><path d="M40 54h120" stroke-width="10"/></g></svg> Mi Almacén</a>
+    <nav class="menu">
+      <a href="#funciones">Funciones</a>
+      <a href="#planes">Planes</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <a class="boton" href="mailto:soporte.mialmacen@gmail.com?subject=Quiero%20probar%20Mi%20Almac%C3%A9n">Probar gratis</a>
+  </div>
+</header>
+
 <section class="portada">
-<h1>Ventas, stock, fiados y caja de tu comercio, en el teléfono</h1>
-<p>Una app para Android pensada para almacenes, kioscos y negocios de barrio. Todo el equipo trabaja con los mismos datos, aunque se corte internet.</p>
+  <div class="contenedor">
+    <div>
+      <span class="etiqueta">● App para Android · 14 días gratis</span>
+      <h1>Tu almacén, <em>ordenado</em> desde el celular.</h1>
+      <p class="bajada">Ventas, stock, fiados y caja de tu comercio en una sola app. Todo tu equipo trabaja con los mismos datos, y si se corta internet seguís vendiendo.</p>
+      <div class="acciones">
+        <a class="boton" href="mailto:soporte.mialmacen@gmail.com?subject=Quiero%20probar%20Mi%20Almac%C3%A9n">Quiero probarla gratis</a>
+        <a class="boton secundario" href="#planes">Ver planes</a>
+      </div>
+      <p class="nota-chica">Para almacenes, kioscos, despensas y negocios de barrio.</p>
+    </div>
+    <div aria-hidden="true">
+      <div class="telefono">
+        <div class="pantalla">
+          <div class="titulo">Vender</div>
+          <div class="buscar">🔎 Buscar o escanear producto</div>
+          <div class="item"><div><b>Leche entera 1 L</b><small>$1.450 c/u</small></div><span class="cant">× 2</span></div>
+          <div class="item"><div><b>Pan lactal</b><small>$2.300 c/u</small></div><span class="cant">× 1</span></div>
+          <div class="item"><div><b>Yerba 1 kg</b><small>$4.900 c/u</small></div><span class="cant">× 1</span></div>
+          <div class="total"><span>Total</span><span>$10.100</span></div>
+          <div class="cobrar">Cobrar</div>
+        </div>
+      </div>
+      <p class="pie-imagen">Imagen ilustrativa</p>
+    </div>
+  </div>
 </section>
 
-<h2>Qué podés hacer</h2>
-<ul class="lista-funciones">
-<li><strong>Vender rápido</strong> con lector de códigos de barras desde la cámara.</li>
-<li><strong>Controlar el stock</strong> y ver qué se está por terminar.</li>
-<li><strong>Anotar fiados</strong> y lo que te va pagando cada cliente.</li>
-<li><strong>Abrir y cerrar la caja</strong> del día.</li>
-<li><strong>Sumar a tu equipo</strong> con un código de invitación, cada uno con su cuenta.</li>
-<li><strong>Comparar precios</strong> con supermercados cercanos, como referencia.</li>
-<li><strong>Descargar tus datos en Excel</strong> cuando quieras. Son tuyos.</li>
-</ul>
+<section class="bloque" id="funciones">
+  <div class="contenedor">
+    <div class="encabezado">
+      <span class="sobre">Funciones</span>
+      <h2>Todo lo que pasa en el mostrador, en un solo lugar</h2>
+      <p>Pensada para usarse rápido, con una mano y entre cliente y cliente.</p>
+    </div>
+    <div class="funciones">
+      <div class="funcion"><div class="icono"><svg viewBox="0 0 24 24"><path d="M4 7V5a1 1 0 0 1 1-1h2M17 4h2a1 1 0 0 1 1 1v2M20 17v2a1 1 0 0 1-1 1h-2M7 20H5a1 1 0 0 1-1-1v-2M8 8v8M12 8v8M16 8v8"/></svg></div><h3>Venta rápida</h3><p>Escaneá el código de barras con la cámara y cobrá en segundos.</p></div>
+      <div class="funcion"><div class="icono"><svg viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></div><h3>Stock al día</h3><p>Cada venta descuenta del stock y ves qué se está por terminar.</p></div>
+      <div class="funcion"><div class="icono"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></svg></div><h3>Caja del día</h3><p>Abrís y cerrás la caja, y sabés cuánta plata tendría que haber.</p></div>
+      <div class="funcion"><div class="icono"><svg viewBox="0 0 24 24"><path d="M6 3h11a2 2 0 0 1 2 2v16H8a2 2 0 0 1-2-2z"/><path d="M10 8h5M10 12h5M6 17a2 2 0 0 1 2-2h11"/></svg></div><h3>Fiados</h3><p>Anotá lo que te deben y lo que te va pagando cada cliente.</p></div>
+      <div class="funcion"><div class="icono"><svg viewBox="0 0 24 24"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div><h3>Comparar precios</h3><p>Mirá precios de supermercados cercanos como referencia.</p></div>
+      <div class="funcion"><div class="icono"><svg viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M2 21v-1a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v1M16 3.5a4 4 0 0 1 0 7M22 21v-1a6 6 0 0 0-4-5.6"/></svg></div><h3>Todo tu equipo</h3><p>Sumá dueños y encargados con un código. Cada uno con su cuenta.</p></div>
+      <div class="funcion"><div class="icono"><svg viewBox="0 0 24 24"><path d="M2 2l20 20M8.5 16.5a5 5 0 0 1 7 0M5 12.6a10.9 10.9 0 0 1 5-2.4M19 12.6a11 11 0 0 0-2-1.4M1.5 9a16 16 0 0 1 4.6-2.9M22.5 9a16 16 0 0 0-11.8-3.9M12 20h.01"/></svg></div><h3>Sin internet también</h3><p>Seguís vendiendo sin conexión y se sube solo cuando vuelve.</p></div>
+      <div class="funcion"><div class="icono"><svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></div><h3>Tus datos, tuyos</h3><p>Descargá todo en Excel cuando quieras.</p></div>
+    </div>
+  </div>
+</section>
 
-<h2>Planes</h2>
-<div class="aviso">Probala <strong>gratis durante 14 días</strong>, sin cargar tarjeta.</div>
-<div class="planes">
-<div class="plan"><h3>Individual</h3><div class="precio">$10.000 <small>por mes</small></div><p>1 teléfono</p></div>
-<div class="plan"><h3>Dúo</h3><div class="precio">$18.000 <small>por mes</small></div><p>2 teléfonos</p></div>
-<div class="plan"><h3>Equipo</h3><div class="precio">$25.000 <small>por mes</small></div><p>3 teléfonos</p></div>
-</div>
-<p>Precios finales en pesos argentinos. El pago es por transferencia. Si te arrepentís dentro de los 10 días de contratar, te devolvemos todo (<a href="terminos.html">ver términos</a>).</p>
+<section class="bloque" style="padding-top:0">
+  <div class="contenedor">
+    <div class="encabezado">
+      <span class="sobre">Cómo empezar</span>
+      <h2>En marcha en tres pasos</h2>
+    </div>
+    <div class="pasos">
+      <div class="paso"><h3>Creá tu negocio</h3><p>Entrás con tu mail y arrancás la prueba gratis de 14 días.</p></div>
+      <div class="paso"><h3>Cargá tus productos</h3><p>Con nombre, precio y stock. El código de barras lo leés con la cámara.</p></div>
+      <div class="paso"><h3>Sumá a tu equipo</h3><p>Les pasás un código de invitación y venden desde su propio teléfono.</p></div>
+    </div>
+  </div>
+</section>
 
-<h2>Ayuda y contacto</h2>
-<p>Escribinos a <a href="mailto:soporte.mialmacen@gmail.com">soporte.mialmacen@gmail.com</a>. Dentro de la app también tenés Ajustes → Ayuda.</p>
+<section class="bloque planes-fondo" id="planes">
+  <div class="contenedor">
+    <div class="encabezado">
+      <span class="sobre">Planes</span>
+      <h2>Un precio por mes, según cuántos teléfonos usen la app</h2>
+      <p>Todos los planes tienen todas las funciones.</p>
+    </div>
+    <div class="prueba">🎁 Probala gratis 14 días. No hace falta tarjeta.</div>
+    <div class="planes">
+      <div class="plan">
+        <h3>Individual</h3><p class="para">Para quien atiende solo.</p>
+        <div class="precio">$10.000 <span>/ mes</span></div>
+        <ul><li>1 teléfono</li><li>Todas las funciones</li><li>Descarga en Excel</li></ul>
+      </div>
+      <div class="plan destacado">
+        <span class="cinta">Recomendado</span>
+        <h3>Dúo</h3><p class="para">Para dos personas o socios.</p>
+        <div class="precio">$18.000 <span>/ mes</span></div>
+        <ul><li>2 teléfonos</li><li>Todas las funciones</li><li>Cada uno con su cuenta</li></ul>
+      </div>
+      <div class="plan">
+        <h3>Equipo</h3><p class="para">Para negocios con empleados.</p>
+        <div class="precio">$25.000 <span>/ mes</span></div>
+        <ul><li>3 teléfonos</li><li>Todas las funciones</li><li>Dueños y encargados</li></ul>
+      </div>
+    </div>
+    <p class="letra-chica">Precios finales en pesos argentinos. El pago es por transferencia. Si te arrepentís dentro de los 10 días de contratar, te devolvemos todo. Detalles en los <a href="terminos.html">términos y condiciones</a>.</p>
+  </div>
+</section>
 
-<h2>Legales</h2>
-<ul>
-<li><a href="terminos.html">Términos y condiciones</a></li>
-<li><a href="privacidad.html">Política de privacidad</a></li>
-<li><a href="borrar-cuenta.html">Cómo borrar tu cuenta y tus datos</a></li>
-</ul>
-</main>
+<section class="bloque" id="preguntas">
+  <div class="contenedor">
+    <div class="encabezado">
+      <span class="sobre">Preguntas frecuentes</span>
+      <h2>Lo que más nos preguntan</h2>
+    </div>
+    <div class="preguntas">
+      <details><summary>¿Funciona en iPhone?</summary><p>Por ahora Mi Almacén es solo para teléfonos Android.</p></details>
+      <details><summary>¿Necesito internet para vender?</summary><p>No. Si se corta la conexión seguís vendiendo, y lo que hiciste se sube solo cuando vuelve.</p></details>
+      <details><summary>¿Emite facturas?</summary><p>No. Mi Almacén no es un controlador fiscal ni emite facturas: la facturación sigue siendo del comercio.</p></details>
+      <details><summary>¿Cómo se paga?</summary><p>Por transferencia, a los datos que muestra la app. Mandás el comprobante y activamos el plan.</p></details>
+      <details><summary>¿Qué pasa si no pago a tiempo?</summary><p>Tenés 5 días más para pagar. Después la app queda en solo lectura: podés ver tus datos y descargarlos en Excel, pero no cargar nuevos hasta que pagues.</p></details>
+      <details><summary>¿Puedo arrepentirme?</summary><p>Sí. Dentro de los 10 días de contratar tocás el Botón de arrepentimiento en la app y te devolvemos todo lo que pagaste.</p></details>
+      <details><summary>¿Puedo borrar mi cuenta?</summary><p>Sí, cuando quieras, desde Ajustes. <a href="borrar-cuenta.html">Ver cómo</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="bloque" style="padding-top:0">
+  <div class="contenedor">
+    <div class="cierre">
+      <h2>Probá Mi Almacén 14 días gratis</h2>
+      <p>Escribinos y te ayudamos a arrancar.</p>
+      <a class="boton" href="mailto:soporte.mialmacen@gmail.com?subject=Quiero%20probar%20Mi%20Almac%C3%A9n">soporte.mialmacen@gmail.com</a>
+    </div>
+  </div>
+</section>
+
 <footer>
-<a href="index.html">Inicio</a> · <a href="terminos.html">Términos</a> ·
-<a href="privacidad.html">Privacidad</a> · <a href="borrar-cuenta.html">Borrar cuenta</a>
+  <div class="contenedor">
+    <div>
+      <a href="index.html" class="marca"><svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" rx="46" fill="#16a34a"/><g transform="translate(28,27) scale(.72)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><path d="M46 150V92c0-16 12-26 27-26s27 10 27 26v58M100 150V92c0-16 12-26 27-26s27 10 27 26v58" stroke-width="20"/><path d="M40 54h120" stroke-width="10"/></g></svg> Mi Almacén</a>
+      <p class="copy">Ventas, stock, fiados y caja para tu comercio.</p>
+    </div>
+    <nav class="links-pie">
+      <a href="terminos.html">Términos</a>
+      <a href="privacidad.html">Privacidad</a>
+      <a href="borrar-cuenta.html">Borrar cuenta</a>
+      <a href="mailto:soporte.mialmacen@gmail.com">soporte.mialmacen@gmail.com</a>
+    </nav>
+  </div>
 </footer>
 </body>
 </html>
