@@ -223,3 +223,39 @@ code{background:#eef2ef;padding:1px 6px;border-radius:6px;font-size:.92em}
 @keyframes subir-adelante{from{opacity:0;transform:translate(42px,60px) rotate(6deg)}}
 @keyframes subir-atras{from{opacity:0;transform:translateY(80px) rotate(-12deg)}}
 @media (prefers-reduced-motion:reduce){.js .aparece{opacity:1;transform:none}.js .portada-texto > *,.js .portada .telefono{animation:none}}
+/* Secciones oscuras (como la web anterior), alternadas con las claras */
+.portada,.rubros,.oscuro,footer,.cabeza-legal{--osc-texto:#aab5ae;--osc-suave:#7f8b84}
+.portada{color:#e8ece9;background:radial-gradient(900px 520px at 85% 20%,rgba(34,197,94,.22),transparent 60%),radial-gradient(700px 420px at 0% 100%,rgba(22,163,74,.16),transparent 60%),var(--tinta)}
+.portada h1{color:#fff}
+.portada h1 em{color:var(--verde-vivo)}
+.portada .bajada{color:var(--osc-texto)}
+.portada .etiqueta{color:var(--verde-vivo);background:rgba(34,197,94,.1);border-color:rgba(34,197,94,.3);box-shadow:none}
+.portada .boton.secundario{background:transparent;color:#fff;border-color:rgba(255,255,255,.25)}
+.portada .boton.secundario:hover{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.4)}
+.portada .garantias li{color:var(--osc-texto)}
+.portada .garantias svg{background:rgba(34,197,94,.15);stroke:var(--verde-vivo)}
+.portada .telefono{box-shadow:0 30px 70px -10px rgba(0,0,0,.7),inset 0 0 0 1.5px rgba(255,255,255,.14)}
+.rubros{background:var(--tinta);border-top:1px solid rgba(255,255,255,.07);border-bottom:0}
+.rubros p{color:var(--osc-suave)}
+.rubros li{color:#d6ded9}
+section.bloque.oscuro{background:radial-gradient(800px 400px at 50% 0%,rgba(34,197,94,.12),transparent 65%),var(--tinta)}
+.oscuro .sobre{color:var(--verde-vivo)}
+.oscuro .encabezado h2{color:#fff}
+.oscuro .encabezado p{color:var(--osc-texto)}
+.oscuro .funcion{background:#141d18;border-color:rgba(255,255,255,.08);box-shadow:none}
+.oscuro .funcion:hover{border-color:rgba(34,197,94,.35);box-shadow:none}
+.oscuro .funcion h3{color:#fff}
+.oscuro .funcion p{color:#9aa69f}
+.oscuro .icono{background:rgba(34,197,94,.14);color:var(--verde-vivo)}
+.plan.destacado{background:var(--tinta);color:#e8ece9;border-color:var(--tinta);box-shadow:0 24px 48px -16px rgba(12,20,16,.5)}
+.plan.destacado h3,.plan.destacado .precio{color:#fff}
+.plan.destacado .para,.plan.destacado .precio span{color:#9aa69f}
+.plan.destacado .precio{border-bottom-color:rgba(255,255,255,.12)}
+.plan.destacado li::before{background-color:rgba(34,197,94,.18)}
+footer{background:var(--tinta);border-top:0;color:#9aa69f}
+footer .pie-columna strong,footer .marca{color:#fff}
+footer a{color:#c9d2cd}
+footer a:hover{color:var(--verde-vivo)}
+.cabeza-legal{background:radial-gradient(700px 300px at 85% 0%,rgba(34,197,94,.2),transparent 65%),var(--tinta);border-bottom:0}
+.cabeza-legal h1{color:#fff}
+.cabeza-legal p{color:var(--osc-texto)}
