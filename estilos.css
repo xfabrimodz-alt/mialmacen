@@ -49,7 +49,7 @@ p{text-wrap:pretty}
 .portada h1 em{font-style:normal;color:var(--verde)}
 .bajada{font-size:clamp(17px,2.3vw,20px);line-height:1.6;color:var(--gris);max-width:540px;margin:0 0 32px}
 .acciones{display:flex;flex-wrap:wrap;gap:12px}
-.garantias{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px}
+.garantias{display:grid;grid-template-columns:repeat(2,max-content);gap:12px 28px;margin-top:28px}
 .garantias li{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--gris)}
 .portada-imagen{position:relative;display:flex;justify-content:center;min-height:470px}
 
