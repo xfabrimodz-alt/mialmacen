@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es-AR">
 <head>
+<script>document.documentElement.classList.add("js")</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mi Almacén · Ventas, stock, fiados y caja de tu comercio</title>
@@ -63,46 +64,56 @@
 
 <section class="bloque" id="funciones">
   <div class="contenedor">
-    <div class="encabezado centrado">
+    <div class="encabezado centrado aparece">
       <span class="sobre">Funciones</span>
       <h2>Todo lo que pasa en el mostrador, en un solo lugar</h2>
       <p>Pensada para usarse rápido, con una mano y entre cliente y cliente.</p>
     </div>
-    <div class="muestra">
-      <div class="muestra-texto">
+    <div class="recorrido">
+      <div class="recorrido-pasos">
+    <div class="muestra" data-pantalla="0">
+      <div class="muestra-texto aparece">
         <span class="sobre">Vender</span>
         <h3>Cobrá en segundos</h3>
         <p>Tocás los productos o escaneás el código de barras con la cámara, y la venta queda guardada con el método de pago.</p>
         <ul class="tildes"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Escaneo con la cámara del celular</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Venta por kilo, por gramos o por importe</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Buscador rápido para encontrar cualquier producto</li></ul>
       </div>
-      <div class="muestra-imagen"><div class="telefono "><img src="img/vender.webp" width="540" height="960" alt="Pantalla Vender de Mi Almacén con la lista de productos" loading="lazy" decoding="async"></div></div>
+      <div class="muestra-imagen aparece"><div class="telefono "><img src="img/vender.webp" width="540" height="960" alt="Pantalla Vender de Mi Almacén con la lista de productos" loading="lazy" decoding="async"></div></div>
     </div>
-    <div class="muestra invertida">
-      <div class="muestra-texto">
+    <div class="muestra invertida" data-pantalla="1">
+      <div class="muestra-texto aparece">
         <span class="sobre">Stock</span>
         <h3>El stock se actualiza solo</h3>
         <p>Cada venta descuenta del stock en todos los teléfonos del negocio, y ves qué productos se están por terminar.</p>
         <ul class="tildes"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Precio, costo y margen de cada producto</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Categorías según el rubro de tu negocio</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Compará con precios de supermercados cercanos</li></ul>
       </div>
-      <div class="muestra-imagen"><div class="telefono "><img src="img/stock.webp" width="540" height="960" alt="Pantalla Stock de Mi Almacén con productos, precios y cantidades" loading="lazy" decoding="async"></div></div>
+      <div class="muestra-imagen aparece"><div class="telefono "><img src="img/stock.webp" width="540" height="960" alt="Pantalla Stock de Mi Almacén con productos, precios y cantidades" loading="lazy" decoding="async"></div></div>
     </div>
-    <div class="muestra">
-      <div class="muestra-texto">
+    <div class="muestra" data-pantalla="2">
+      <div class="muestra-texto aparece">
         <span class="sobre">Fiados</span>
         <h3>Los fiados, sin cuaderno</h3>
         <p>Anotá lo que te debe cada cliente y lo que te va pagando. Ves el total pendiente de un vistazo.</p>
         <ul class="tildes"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Una nota por cliente para acordarte de todo</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Lo marcás como cobrado con un toque</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Todo el equipo ve la misma lista</li></ul>
       </div>
-      <div class="muestra-imagen"><div class="telefono "><img src="img/fiados.webp" width="540" height="960" alt="Pantalla Fiados de Mi Almacén con un cliente pendiente" loading="lazy" decoding="async"></div></div>
+      <div class="muestra-imagen aparece"><div class="telefono "><img src="img/fiados.webp" width="540" height="960" alt="Pantalla Fiados de Mi Almacén con un cliente pendiente" loading="lazy" decoding="async"></div></div>
     </div>
-    <div class="muestra invertida">
-      <div class="muestra-texto">
+    <div class="muestra invertida" data-pantalla="3">
+      <div class="muestra-texto aparece">
         <span class="sobre">Ventas y caja</span>
         <h3>Sabés cuánto vendiste y cuánto ganaste</h3>
         <p>Mirá lo vendido en el día, la semana y el mes, con la ganancia y los productos que más salen.</p>
         <ul class="tildes"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Abrís y cerrás la caja, y ves si sobra o falta plata</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Ticket promedio y cantidad de ventas</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Descargá todo en Excel cuando quieras</li></ul>
       </div>
-      <div class="muestra-imagen"><div class="telefono "><img src="img/ventas.webp" width="540" height="960" alt="Pantalla Ventas de Mi Almacén con el total vendido y la ganancia" loading="lazy" decoding="async"></div></div>
+      <div class="muestra-imagen aparece"><div class="telefono "><img src="img/ventas.webp" width="540" height="960" alt="Pantalla Ventas de Mi Almacén con el total vendido y la ganancia" loading="lazy" decoding="async"></div></div>
+    </div>
+      </div>
+      <div class="recorrido-fijo" aria-hidden="true">
+        <div class="recorrido-pegado">
+          <div class="telefono"><img src="img/vender.webp" width="540" height="960" alt="" loading="lazy" decoding="async" class="activa"><img src="img/stock.webp" width="540" height="960" alt="" loading="lazy" decoding="async"><img src="img/fiados.webp" width="540" height="960" alt="" loading="lazy" decoding="async"><img src="img/ventas.webp" width="540" height="960" alt="" loading="lazy" decoding="async"></div>
+          <div class="puntos"><i class="activa"></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
     </div>
     <p class="pie-imagen">Capturas reales de la app, con datos de ejemplo.</p>
   </div>
@@ -110,58 +121,58 @@
 
 <section class="bloque gris">
   <div class="contenedor">
-    <div class="encabezado centrado">
+    <div class="encabezado centrado aparece">
       <span class="sobre">Y además</span>
       <h2>Hecha para el día a día de un negocio de barrio</h2>
     </div>
     <div class="funciones">
-      <div class="funcion"><div class="icono"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V5a1 1 0 0 1 1-1h2M17 4h2a1 1 0 0 1 1 1v2M20 17v2a1 1 0 0 1-1 1h-2M7 20H5a1 1 0 0 1-1-1v-2M8 8v8M12 8v8M16 8v8"/></svg></div><h3>Venta rápida</h3><p>Escaneá el código de barras con la cámara y cobrá en segundos.</p></div>
-      <div class="funcion"><div class="icono"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></div><h3>Stock al día</h3><p>Cada venta descuenta del stock y ves qué se está por terminar.</p></div>
-      <div class="funcion"><div class="icono"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></svg></div><h3>Caja del día</h3><p>Abrís y cerrás la caja, y sabés cuánta plata tendría que haber.</p></div>
-      <div class="funcion"><div class="icono"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h11a2 2 0 0 1 2 2v16H8a2 2 0 0 1-2-2z"/><path d="M10 8h5M10 12h5M6 17a2 2 0 0 1 2-2h11"/></svg></div><h3>Fiados</h3><p>Anotá lo que te deben y lo que te va pagando cada cliente.</p></div>
-      <div class="funcion"><div class="icono"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div><h3>Comparar precios</h3><p>Mirá precios de supermercados cercanos como referencia.</p></div>
-      <div class="funcion"><div class="icono"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="4"/><path d="M2 21v-1a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v1M16 3.5a4 4 0 0 1 0 7M22 21v-1a6 6 0 0 0-4-5.6"/></svg></div><h3>Todo tu equipo</h3><p>Sumá dueños y encargados con un código. Cada uno con su cuenta.</p></div>
-      <div class="funcion"><div class="icono"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l20 20M8.5 16.5a5 5 0 0 1 7 0M5 12.6a10.9 10.9 0 0 1 5-2.4M19 12.6a11 11 0 0 0-2-1.4M1.5 9a16 16 0 0 1 4.6-2.9M22.5 9a16 16 0 0 0-11.8-3.9M12 20h.01"/></svg></div><h3>Sin internet también</h3><p>Seguís vendiendo sin conexión y se sube solo cuando vuelve.</p></div>
-      <div class="funcion"><div class="icono"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></div><h3>Tus datos, tuyos</h3><p>Descargá todo en Excel cuando quieras.</p></div>
+      <div class="funcion aparece"><div class="icono"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V5a1 1 0 0 1 1-1h2M17 4h2a1 1 0 0 1 1 1v2M20 17v2a1 1 0 0 1-1 1h-2M7 20H5a1 1 0 0 1-1-1v-2M8 8v8M12 8v8M16 8v8"/></svg></div><h3>Venta rápida</h3><p>Escaneá el código de barras con la cámara y cobrá en segundos.</p></div>
+      <div class="funcion aparece"><div class="icono"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></div><h3>Stock al día</h3><p>Cada venta descuenta del stock y ves qué se está por terminar.</p></div>
+      <div class="funcion aparece"><div class="icono"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></svg></div><h3>Caja del día</h3><p>Abrís y cerrás la caja, y sabés cuánta plata tendría que haber.</p></div>
+      <div class="funcion aparece"><div class="icono"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h11a2 2 0 0 1 2 2v16H8a2 2 0 0 1-2-2z"/><path d="M10 8h5M10 12h5M6 17a2 2 0 0 1 2-2h11"/></svg></div><h3>Fiados</h3><p>Anotá lo que te deben y lo que te va pagando cada cliente.</p></div>
+      <div class="funcion aparece"><div class="icono"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div><h3>Comparar precios</h3><p>Mirá precios de supermercados cercanos como referencia.</p></div>
+      <div class="funcion aparece"><div class="icono"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="4"/><path d="M2 21v-1a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v1M16 3.5a4 4 0 0 1 0 7M22 21v-1a6 6 0 0 0-4-5.6"/></svg></div><h3>Todo tu equipo</h3><p>Sumá dueños y encargados con un código. Cada uno con su cuenta.</p></div>
+      <div class="funcion aparece"><div class="icono"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l20 20M8.5 16.5a5 5 0 0 1 7 0M5 12.6a10.9 10.9 0 0 1 5-2.4M19 12.6a11 11 0 0 0-2-1.4M1.5 9a16 16 0 0 1 4.6-2.9M22.5 9a16 16 0 0 0-11.8-3.9M12 20h.01"/></svg></div><h3>Sin internet también</h3><p>Seguís vendiendo sin conexión y se sube solo cuando vuelve.</p></div>
+      <div class="funcion aparece"><div class="icono"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></div><h3>Tus datos, tuyos</h3><p>Descargá todo en Excel cuando quieras.</p></div>
     </div>
   </div>
 </section>
 
 <section class="bloque">
   <div class="contenedor">
-    <div class="encabezado centrado">
+    <div class="encabezado centrado aparece">
       <span class="sobre">Cómo empezar</span>
       <h2>En marcha en tres pasos</h2>
     </div>
     <div class="pasos">
-      <div class="paso"><h3>Creá tu negocio</h3><p>Entrás con tu mail y arrancás la prueba gratis de 14 días.</p></div>
-      <div class="paso"><h3>Cargá tus productos</h3><p>Con nombre, precio y stock. El código de barras lo leés con la cámara.</p></div>
-      <div class="paso"><h3>Sumá a tu equipo</h3><p>Les pasás un código de invitación y venden desde su propio teléfono.</p></div>
+      <div class="paso aparece"><h3>Creá tu negocio</h3><p>Entrás con tu mail y arrancás la prueba gratis de 14 días.</p></div>
+      <div class="paso aparece"><h3>Cargá tus productos</h3><p>Con nombre, precio y stock. El código de barras lo leés con la cámara.</p></div>
+      <div class="paso aparece"><h3>Sumá a tu equipo</h3><p>Les pasás un código de invitación y venden desde su propio teléfono.</p></div>
     </div>
   </div>
 </section>
 
 <section class="bloque gris" id="planes">
   <div class="contenedor">
-    <div class="encabezado centrado">
+    <div class="encabezado centrado aparece">
       <span class="sobre">Planes</span>
       <h2>Un precio por mes, según cuántos teléfonos usen la app</h2>
       <p>Todos los planes tienen todas las funciones.</p>
     </div>
     <div class="prueba">🎁 Probala gratis 14 días. No hace falta tarjeta.</div>
     <div class="planes">
-      <div class="plan">
+      <div class="plan aparece">
         <h3>Individual</h3><p class="para">Para quien atiende solo.</p>
         <div class="precio">$10.000 <span>/ mes</span></div>
         <ul><li>1 teléfono</li><li>Todas las funciones</li><li>Descarga en Excel</li></ul>
       </div>
-      <div class="plan destacado">
+      <div class="plan destacado aparece">
         <span class="cinta">Recomendado</span>
         <h3>Dúo</h3><p class="para">Para dos personas o socios.</p>
         <div class="precio">$18.000 <span>/ mes</span></div>
         <ul><li>2 teléfonos</li><li>Todas las funciones</li><li>Cada uno con su cuenta</li></ul>
       </div>
-      <div class="plan">
+      <div class="plan aparece">
         <h3>Equipo</h3><p class="para">Para negocios con empleados.</p>
         <div class="precio">$25.000 <span>/ mes</span></div>
         <ul><li>3 teléfonos</li><li>Todas las funciones</li><li>Dueños y encargados</li></ul>
@@ -173,7 +184,7 @@
 
 <section class="bloque" id="preguntas">
   <div class="contenedor angosto">
-    <div class="encabezado centrado">
+    <div class="encabezado centrado aparece">
       <span class="sobre">Preguntas frecuentes</span>
       <h2>Lo que más nos preguntan</h2>
     </div>
@@ -191,7 +202,7 @@
 
 <section class="bloque sin-arriba">
   <div class="contenedor">
-    <div class="cierre">
+    <div class="cierre aparece">
       <div>
         <h2>Probá Mi Almacén 14 días gratis</h2>
         <p>Escribinos y te ayudamos a arrancar.</p>
@@ -226,5 +237,6 @@
     </div>
   </div>
 </footer>
+<script src="animaciones.js?v=1" defer></script>
 </body>
 </html>
