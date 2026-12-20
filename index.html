@@ -5,9 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mi Almacén · Ventas, stock, fiados y caja de tu comercio</title>
 <meta name="description" content="App para Android que registra ventas, stock, fiados y caja de tu comercio, y los comparte entre los teléfonos del negocio. Probala gratis 14 días.">
-<meta name="theme-color" content="#111318">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mi Almacén · Ventas, stock, fiados y caja de tu comercio">
+<meta property="og:description" content="App para Android que registra ventas, stock, fiados y caja de tu comercio. Probala gratis 14 días.">
+<meta property="og:image" content="https://xfabrimodz-alt.github.io/mialmacen/img/compartir.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 200 200%27%3E%3Crect width=%27200%27 height=%27200%27 rx=%2746%27 fill=%27%2316a34a%27/%3E%3Cg transform=%27translate(28,27) scale(.72)%27 fill=%27none%27 stroke=%27%23fff%27 stroke-linecap=%27round%27%3E%3Cpath d=%27M46 150V92c0-16 12-26 27-26s27 10 27 26v58M100 150V92c0-16 12-26 27-26s27 10 27 26v58%27 stroke-width=%2720%27/%3E%3Cpath d=%27M40 54h120%27 stroke-width=%2710%27/%3E%3C/g%3E%3C/svg%3E">
-<link rel="stylesheet" href="estilos.css?v=2">
+<link rel="preload" as="image" href="img/ventas.webp" type="image/webp">
+<link rel="stylesheet" href="estilos.css?v=3">
 </head>
 <body>
 
@@ -19,45 +24,95 @@
       <a href="#planes">Planes</a>
       <a href="#preguntas">Preguntas</a>
     </nav>
-    <a class="boton" href="mailto:soporte.mialmacen@gmail.com?subject=Quiero%20probar%20Mi%20Almac%C3%A9n">Probar gratis</a>
+    <a class="boton chico" href="mailto:soporte.mialmacen@gmail.com?subject=Quiero%20probar%20Mi%20Almac%C3%A9n">Probar gratis</a>
   </div>
 </header>
 
+<main>
 <section class="portada">
   <div class="contenedor">
-    <div>
-      <span class="etiqueta">● App para Android · 14 días gratis</span>
+    <div class="portada-texto">
+      <span class="etiqueta"><i></i>App para Android · 14 días gratis</span>
       <h1>Tu almacén, <em>ordenado</em> desde el celular.</h1>
       <p class="bajada">Ventas, stock, fiados y caja de tu comercio en una sola app. Todo tu equipo trabaja con los mismos datos, y si se corta internet seguís vendiendo.</p>
       <div class="acciones">
         <a class="boton" href="mailto:soporte.mialmacen@gmail.com?subject=Quiero%20probar%20Mi%20Almac%C3%A9n">Quiero probarla gratis</a>
         <a class="boton secundario" href="#planes">Ver planes</a>
       </div>
-      <p class="nota-chica">Para almacenes, kioscos, despensas y negocios de barrio.</p>
+      <ul class="garantias">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>14 días gratis</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Sin tarjeta</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Anda sin internet</li>
+      </ul>
     </div>
-    <div aria-hidden="true">
-      <div class="telefono">
-        <div class="pantalla">
-          <div class="titulo">Vender</div>
-          <div class="buscar">🔎 Buscar o escanear producto</div>
-          <div class="item"><div><b>Leche entera 1 L</b><small>$1.450 c/u</small></div><span class="cant">× 2</span></div>
-          <div class="item"><div><b>Pan lactal</b><small>$2.300 c/u</small></div><span class="cant">× 1</span></div>
-          <div class="item"><div><b>Yerba 1 kg</b><small>$4.900 c/u</small></div><span class="cant">× 1</span></div>
-          <div class="total"><span>Total</span><span>$10.100</span></div>
-          <div class="cobrar">Cobrar</div>
-        </div>
-      </div>
-      <p class="pie-imagen">Imagen ilustrativa</p>
+    <div class="portada-imagen" aria-hidden="true">
+      <div class="telefono atras"><img src="img/stock.webp" width="540" height="960" alt="" decoding="async"></div>
+      <div class="telefono adelante"><img src="img/ventas.webp" width="540" height="960" alt="" decoding="async"></div>
     </div>
+  </div>
+</section>
+
+<section class="rubros" aria-label="Para qué negocios es">
+  <div class="contenedor">
+    <p>Para almacenes, kioscos, despensas y negocios de barrio</p>
+    <ul>
+      <li>Almacenes</li><li>Kioscos</li><li>Despensas</li><li>Verdulerías</li><li>Carnicerías</li><li>Panaderías</li>
+    </ul>
   </div>
 </section>
 
 <section class="bloque" id="funciones">
   <div class="contenedor">
-    <div class="encabezado">
+    <div class="encabezado centrado">
       <span class="sobre">Funciones</span>
       <h2>Todo lo que pasa en el mostrador, en un solo lugar</h2>
       <p>Pensada para usarse rápido, con una mano y entre cliente y cliente.</p>
+    </div>
+    <div class="muestra">
+      <div class="muestra-texto">
+        <span class="sobre">Vender</span>
+        <h3>Cobrá en segundos</h3>
+        <p>Tocás los productos o escaneás el código de barras con la cámara, y la venta queda guardada con el método de pago.</p>
+        <ul class="tildes"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Escaneo con la cámara del celular</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Venta por kilo, por gramos o por importe</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Buscador rápido para encontrar cualquier producto</li></ul>
+      </div>
+      <div class="muestra-imagen"><div class="telefono "><img src="img/vender.webp" width="540" height="960" alt="Pantalla Vender de Mi Almacén con la lista de productos" loading="lazy" decoding="async"></div></div>
+    </div>
+    <div class="muestra invertida">
+      <div class="muestra-texto">
+        <span class="sobre">Stock</span>
+        <h3>El stock se actualiza solo</h3>
+        <p>Cada venta descuenta del stock en todos los teléfonos del negocio, y ves qué productos se están por terminar.</p>
+        <ul class="tildes"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Precio, costo y margen de cada producto</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Categorías según el rubro de tu negocio</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Compará con precios de supermercados cercanos</li></ul>
+      </div>
+      <div class="muestra-imagen"><div class="telefono "><img src="img/stock.webp" width="540" height="960" alt="Pantalla Stock de Mi Almacén con productos, precios y cantidades" loading="lazy" decoding="async"></div></div>
+    </div>
+    <div class="muestra">
+      <div class="muestra-texto">
+        <span class="sobre">Fiados</span>
+        <h3>Los fiados, sin cuaderno</h3>
+        <p>Anotá lo que te debe cada cliente y lo que te va pagando. Ves el total pendiente de un vistazo.</p>
+        <ul class="tildes"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Una nota por cliente para acordarte de todo</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Lo marcás como cobrado con un toque</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Todo el equipo ve la misma lista</li></ul>
+      </div>
+      <div class="muestra-imagen"><div class="telefono "><img src="img/fiados.webp" width="540" height="960" alt="Pantalla Fiados de Mi Almacén con un cliente pendiente" loading="lazy" decoding="async"></div></div>
+    </div>
+    <div class="muestra invertida">
+      <div class="muestra-texto">
+        <span class="sobre">Ventas y caja</span>
+        <h3>Sabés cuánto vendiste y cuánto ganaste</h3>
+        <p>Mirá lo vendido en el día, la semana y el mes, con la ganancia y los productos que más salen.</p>
+        <ul class="tildes"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Abrís y cerrás la caja, y ves si sobra o falta plata</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Ticket promedio y cantidad de ventas</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Descargá todo en Excel cuando quieras</li></ul>
+      </div>
+      <div class="muestra-imagen"><div class="telefono "><img src="img/ventas.webp" width="540" height="960" alt="Pantalla Ventas de Mi Almacén con el total vendido y la ganancia" loading="lazy" decoding="async"></div></div>
+    </div>
+    <p class="pie-imagen">Capturas reales de la app, con datos de ejemplo.</p>
+  </div>
+</section>
+
+<section class="bloque gris">
+  <div class="contenedor">
+    <div class="encabezado centrado">
+      <span class="sobre">Y además</span>
+      <h2>Hecha para el día a día de un negocio de barrio</h2>
     </div>
     <div class="funciones">
       <div class="funcion"><div class="icono"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V5a1 1 0 0 1 1-1h2M17 4h2a1 1 0 0 1 1 1v2M20 17v2a1 1 0 0 1-1 1h-2M7 20H5a1 1 0 0 1-1-1v-2M8 8v8M12 8v8M16 8v8"/></svg></div><h3>Venta rápida</h3><p>Escaneá el código de barras con la cámara y cobrá en segundos.</p></div>
@@ -72,9 +127,9 @@
   </div>
 </section>
 
-<section class="bloque" style="padding-top:0">
+<section class="bloque">
   <div class="contenedor">
-    <div class="encabezado">
+    <div class="encabezado centrado">
       <span class="sobre">Cómo empezar</span>
       <h2>En marcha en tres pasos</h2>
     </div>
@@ -86,9 +141,9 @@
   </div>
 </section>
 
-<section class="bloque planes-fondo" id="planes">
+<section class="bloque gris" id="planes">
   <div class="contenedor">
-    <div class="encabezado">
+    <div class="encabezado centrado">
       <span class="sobre">Planes</span>
       <h2>Un precio por mes, según cuántos teléfonos usen la app</h2>
       <p>Todos los planes tienen todas las funciones.</p>
@@ -117,8 +172,8 @@
 </section>
 
 <section class="bloque" id="preguntas">
-  <div class="contenedor">
-    <div class="encabezado">
+  <div class="contenedor angosto">
+    <div class="encabezado centrado">
       <span class="sobre">Preguntas frecuentes</span>
       <h2>Lo que más nos preguntan</h2>
     </div>
@@ -134,28 +189,41 @@
   </div>
 </section>
 
-<section class="bloque" style="padding-top:0">
+<section class="bloque sin-arriba">
   <div class="contenedor">
     <div class="cierre">
-      <h2>Probá Mi Almacén 14 días gratis</h2>
-      <p>Escribinos y te ayudamos a arrancar.</p>
-      <a class="boton" href="mailto:soporte.mialmacen@gmail.com?subject=Quiero%20probar%20Mi%20Almac%C3%A9n">soporte.mialmacen@gmail.com</a>
+      <div>
+        <h2>Probá Mi Almacén 14 días gratis</h2>
+        <p>Escribinos y te ayudamos a arrancar.</p>
+      </div>
+      <a class="boton blanco" href="mailto:soporte.mialmacen@gmail.com?subject=Quiero%20probar%20Mi%20Almac%C3%A9n">soporte.mialmacen@gmail.com</a>
     </div>
   </div>
 </section>
+</main>
 
 <footer>
   <div class="contenedor">
-    <div>
+    <div class="pie-marca">
       <a href="index.html" class="marca"><svg viewBox="0 0 200 200" width="34" height="34" aria-hidden="true"><rect width="200" height="200" rx="46" fill="#16a34a"/><g transform="translate(28,27) scale(.72)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><path d="M46 150V92c0-16 12-26 27-26s27 10 27 26v58M100 150V92c0-16 12-26 27-26s27 10 27 26v58" stroke-width="20"/><path d="M40 54h120" stroke-width="10"/></g></svg> Mi Almacén</a>
-      <p class="copy">Ventas, stock, fiados y caja para tu comercio.</p>
+      <p>Ventas, stock, fiados y caja para tu comercio.</p>
     </div>
-    <nav class="links-pie">
+    <nav class="pie-columna" aria-label="Producto">
+      <strong>Producto</strong>
+      <a href="index.html#funciones">Funciones</a>
+      <a href="index.html#planes">Planes</a>
+      <a href="index.html#preguntas">Preguntas</a>
+    </nav>
+    <nav class="pie-columna" aria-label="Legal">
+      <strong>Legal</strong>
       <a href="terminos.html">Términos</a>
       <a href="privacidad.html">Privacidad</a>
       <a href="borrar-cuenta.html">Borrar cuenta</a>
-      <a href="mailto:soporte.mialmacen@gmail.com">soporte.mialmacen@gmail.com</a>
     </nav>
+    <div class="pie-columna">
+      <strong>Contacto</strong>
+      <a href="mailto:soporte.mialmacen@gmail.com">soporte.mialmacen@gmail.com</a>
+    </div>
   </div>
 </footer>
 </body>
